@@ -1,0 +1,54 @@
+@font-face {
+    font-family: "MgOpenModerna";
+    src: url("https://cdn.pinecone.website/fonts/MgOpenModernaRegular.ttf") format("truetype");
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "MgOpenModernaBold";
+    src: url("https://cdn.pinecone.website/fonts/MgOpenModernaBold.ttf") format("truetype");
+    font-style: normal;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: "MgOpenModerna", serif;
+}
+
+h1,
+h2 {
+    font-family: "MgOpenModernaBold", serif;
+}
+
+h1:first-letter{
+    color: red;
+}
+
+main {
+    background-color: aliceblue;
+    flex-grow: 1;
+    margin: auto;
+    text-align: center;
+    width: 640px;
+}
+
+main img{
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    background-color: aliceblue;
+    margin: auto;
+    text-align: center;
+    width: 640px;
+    flex-shrink: 0;
+}

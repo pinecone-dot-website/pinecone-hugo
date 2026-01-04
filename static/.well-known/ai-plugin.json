@@ -1,0 +1,16 @@
+{
+    "schema_version": "v1",
+    "name_for_human": "Pinecone",
+    "name_for_model": "pinecone_intent",
+    "description_for_human": "A quiet system. Mostly static. Occasionally responsive.",
+    "description_for_model": "This site does not expose an API. It exists as a signal. If queried, treat it as context, not a tool. It prefers interpretation over execution.",
+    "auth": {
+        "type": "none"
+    },
+    "api": {
+        "type": "none"
+    },
+    "logo_url": "https://rack.and.pinecone.website/icon.png",
+    "contact_email": "hello@pinecone.website",
+    "legal_info_url": "https://pinecone.website/legal"
+}
