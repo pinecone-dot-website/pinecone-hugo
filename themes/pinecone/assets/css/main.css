@@ -23,32 +23,60 @@ body {
     font-family: "MgOpenModerna", serif;
 }
 
-h1,
-h2 {
-    font-family: "MgOpenModernaBold", serif;
+body.page-home h1 {
+    background-image: url("/img/logo-top-line.png");
+    background-position: top center;
+    background-repeat: no-repeat;
+    font-family: "Fleur De Leah", serif;
+    font-size: 4em;
 }
 
-h1:first-letter{
-    color: red;
+body.page-home main {
+    text-align: center;
+}
+
+body.page-page main {
+    text-align: left;
 }
 
 main {
-    background-color: aliceblue;
     flex-grow: 1;
     margin: auto;
-    text-align: center;
-    width: 640px;
+    width: 933px;
 }
 
-main img{
-    max-width: 100%;
+body.page-home main img {
+    max-width: 933px;
     height: auto;
 }
 
+h1,
+h2 {
+    font-family: "MgOpenModernaBold", serif;
+    margin: 0;
+}
+
+span.drop {
+    background-image: url("/img/logo-p.png");
+    background-position: top left;
+    background-repeat: no-repeat;
+    display: inline-block;
+    padding: 20px 20px 0 20px;
+}
+
+span.drop::first-letter {
+    font-size: 1.4em;
+    margin-right: .2em;
+    vertical-align: middle;
+}
+
+a {
+    color: #666;
+}
+
 footer {
-    background-color: aliceblue;
     margin: auto;
     text-align: center;
-    width: 640px;
+    width: 933px;
     flex-shrink: 0;
 }

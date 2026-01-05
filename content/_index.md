@@ -1,10 +1,10 @@
 +++
 title = 'Home'
-date = 2026-01-01T08:00:00-07:00
 draft = false
 +++
 
-![Rack & Pinecone](/img/logo-new.png)
+![Rack & Pinecone](/img/logo-top.png)
+# {{< logotext >}}Rack & Pinecone{{< /logotext >}} llc
+![Boise, ID](/img/logo-bottom.png)
 
-# {{< logotext >}}Rack & Pinecone{{< /logotext >}}
-## LLC Boise ID
+## Boise ID

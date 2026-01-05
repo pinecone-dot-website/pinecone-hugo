@@ -1,0 +1,8 @@
+baseURL = 'https://rack.and.pinecone.website'
+languageCode = 'en-us'
+title = 'RACK & PINECONE'
+theme = 'pinecone'
+
+[params]
+  footerHideThemeName = true
+  homeSubtitle = "BOISE, ID"

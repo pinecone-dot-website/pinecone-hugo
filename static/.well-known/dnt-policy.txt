@@ -1,0 +1,16 @@
+pinecone.website does not use cookies.
+pinecone.website does not use analytics.
+pinecone.website does not use tracking pixels.
+pinecone.website does not fingerprint browsers.
+pinecone.website does not collect personal data.
+
+There are no user accounts.
+There is no behavioral profiling.
+There is nothing to opt out of.
+
+Requests are served.
+Logs exist only as required for basic operation
+and are not used for analysis or resale.
+
+If your browser sends a Do Not Track signal,
+it is respected by default.

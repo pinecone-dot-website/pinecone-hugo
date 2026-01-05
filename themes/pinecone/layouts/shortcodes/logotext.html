@@ -1,1 +1,20 @@
-<span>{{ .Inner }}</span>
+{{- /* Accepts inner content. */ -}}
+{{- $raw := .Get "text" -}}
+
+{{- $raw = .Inner | plainify -}}
+
+{{- /* Normalize internal whitespace, then trim leading/trailing whitespace. */ -}}
+{{- $collapsed := replaceRE "\\s+" " " $raw -}}
+{{- $text := replaceRE "^\\s+|\\s+$" "" $collapsed -}}
+{{- if ne $text "" -}}
+	{{- $words := split $text " " -}}
+	{{- range $i, $w := $words -}}
+		{{- $isSingle := eq (len $w) 1 -}}
+		{{- $hasAlpha := gt (len (findRE "[A-Za-z]" $w)) 0 -}}
+		{{- if and $isSingle (not $hasAlpha) -}}
+			{{ $w }}{{ if lt (add $i 1) (len $words) }} {{ end -}}
+		{{- else -}}
+			<span class="drop">{{ $w | htmlEscape }}</span>{{ if lt (add $i 1) (len $words) }} {{ end -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
