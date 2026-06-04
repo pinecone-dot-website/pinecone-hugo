@@ -3,8 +3,8 @@ title = 'Home'
 draft = false
 +++
 
-![Rack & Pinecone](/img/logo-top.png)
-# {{< logotext >}}Rack & Pinecone{{< /logotext >}} llc
-![Boise, ID](/img/logo-bottom.png)
+# Rack & Pinecone LLC
 
-## Boise ID
+Boise, ID
+
+A small concern, quietly at work out of the high desert. We make a few things, keep a few others, and tend not to explain which is which. Some of it you may run into eventually. Most of it you won't. That's rather the idea.

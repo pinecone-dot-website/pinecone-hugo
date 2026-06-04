@@ -1,0 +1,15 @@
+# Hugo build output
+/public/
+
+# Hugo generated asset cache
+/resources/_gen/
+
+# Hugo build lock
+.hugo_build.lock
+
+# macOS
+.DS_Store
+
+# Local cruft
+errors.log
+*.bak

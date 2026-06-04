@@ -23,7 +23,7 @@ rsync -avz --delete public/ eric@68.183.63.41:/var/www/rack.and.pinecone.website
 ## Architecture
 
 ### Theme Structure
-The site uses a custom `pinecone` theme (not the hermit-v2 submodule). Key files:
+The site uses a custom `pinecone` theme. Key files:
 
 - `themes/pinecone/layouts/baseof.html` - Base template with head, main block, footer
 - `themes/pinecone/layouts/home.html` - Homepage template (renders `.Content`)

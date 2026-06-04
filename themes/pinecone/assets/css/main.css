@@ -10,6 +10,20 @@
     font-style: normal;
 }
 
+:root {
+    --bg: #ffffff;
+    --text: #000000;
+    --link: #666666;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #111111;
+        --text: #e6e6e6;
+        --link: #aaaaaa;
+    }
+}
+
 html,
 body {
     height: 100%;
@@ -21,20 +35,12 @@ body {
     display: flex;
     flex-direction: column;
     font-family: "MgOpenModerna", serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
 }
 
-body.page-home h1 {
-    background-image: url("/img/logo-top-line.png");
-    background-position: top center;
-    background-repeat: no-repeat;
-    font-family: "Fleur De Leah", serif;
-    font-size: 4em;
-}
-
-body.page-home main {
-    text-align: center;
-}
-
+body.page-home main,
 body.page-page main {
     text-align: left;
 }
@@ -43,6 +49,7 @@ main {
     flex-grow: 1;
     margin: auto;
     width: 933px;
+    padding-top: 2rem;
 }
 
 body.page-home main img {
@@ -56,27 +63,26 @@ h2 {
     margin: 0;
 }
 
-span.drop {
-    background-image: url("/img/logo-p.png");
-    background-position: top left;
-    background-repeat: no-repeat;
-    display: inline-block;
-    padding: 20px 20px 0 20px;
-}
-
-span.drop::first-letter {
-    font-size: 1.4em;
-    margin-right: .2em;
-    vertical-align: middle;
-}
-
 a {
-    color: #666;
+    color: var(--link);
 }
 
 footer {
     margin: auto;
-    text-align: center;
+    text-align: left;
     width: 933px;
     flex-shrink: 0;
+}
+
+.rp-logo-link {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 0.5rem;
+}
+
+.rp-logo {
+    width: 42px;
+    height: auto;
+    display: block;
+    opacity: 0.85;
 }

@@ -1,4 +1,5 @@
 
 <p>
+	<a class="rp-logo-link" href="{{ .Site.BaseURL }}" aria-label="{{ .Site.Title }} home">{{ partial "logo.html" . }}</a>
 	&copy; {{ now.Format (default "2006" .Site.Params.dateform.CopyrightDate) }} <a href="{{ .Site.BaseURL }}">{{ .Site.Title }}</a>
 </p>
