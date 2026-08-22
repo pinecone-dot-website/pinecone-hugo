@@ -1,0 +1,21 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+
+  {{ .Content }}
+
+  <ul class="project-list">
+    {{ range hugo.Data.projects }}
+      <li class="project">
+        <h2 class="project-name">
+          <a href="{{ .url }}" rel="noopener">{{ .name }}</a>
+        </h2>
+        <p class="project-tagline">{{ .tagline | safeHTML }}</p>
+        <p class="project-description">{{ .description | safeHTML }}</p>
+        <p class="project-meta">
+          <a class="project-host" href="{{ .url }}" rel="noopener">{{ .host }}</a>
+          {{ with .status }}<span class="project-status">{{ . }}</span>{{ end }}
+        </p>
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}

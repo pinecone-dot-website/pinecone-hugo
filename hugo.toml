@@ -7,3 +7,4 @@ disableKinds = ['taxonomy', 'term']
 [params]
   footerHideThemeName = true
   homeSubtitle = "BOISE, ID"
+  description = "A small concern, quietly at work out of the high desert. Boise, ID."

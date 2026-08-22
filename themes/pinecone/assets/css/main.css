@@ -14,6 +14,8 @@
     --bg: #ffffff;
     --text: #000000;
     --link: #666666;
+    --rule: #dddddd;
+    --muted: #777777;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -21,6 +23,8 @@
         --bg: #111111;
         --text: #e6e6e6;
         --link: #aaaaaa;
+        --rule: #333333;
+        --muted: #888888;
     }
 }
 
@@ -49,6 +53,7 @@ main {
     flex-grow: 1;
     margin: auto;
     width: 933px;
+    max-width: calc(100% - 2rem);
     padding-top: 2rem;
 }
 
@@ -71,7 +76,55 @@ footer {
     margin: auto;
     text-align: left;
     width: 933px;
+    max-width: calc(100% - 2rem);
     flex-shrink: 0;
+}
+
+/* /projects/ */
+
+.project-list {
+    list-style: none;
+    margin: 2.5rem 0 0;
+    padding: 0;
+}
+
+.project + .project {
+    margin-top: 2.5rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--rule);
+}
+
+.project-name {
+    font-size: 1.5rem;
+}
+
+.project-name a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.project-name a:hover {
+    text-decoration: underline;
+}
+
+.project-tagline {
+    margin: 0.25rem 0 0;
+}
+
+.project-description {
+    margin: 0.75rem 0 0;
+    max-width: 62ch;
+}
+
+.project-meta {
+    margin: 0.75rem 0 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.project-status::before {
+    content: "\00b7";
+    margin: 0 0.5rem;
 }
 
 .rp-logo-link {
