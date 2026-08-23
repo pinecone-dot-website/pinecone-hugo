@@ -1,15 +1,15 @@
 # Public projects, in the order they should appear on /projects/.
 # Add a new one by copying a block. `status` is free text; keep it short.
 
-- name: herd!
-  url: https://herd.courses/
-  host: herd.courses
-  tagline: A tiny herding game for thumbs, browsers, and pockets.
-  status: Playable
+- name: on larping
+  url: https://larping.garden/
+  host: larping.garden
+  tagline: A game about the human work beneath fantasy play.
+  status: In development
   description: >-
-    Everything with hooves is afraid of your thumb. Nudge a nervous flock
-    across the pasture, fit the sheep into the pen, and try not to overthink
-    it. Play it in a browser right now, or take it along on iOS.
+    A collection of small, changing games about what makes fantasy play work:
+    committing to the bit, reading the room, negotiating the rules, and making
+    an imagined world real for someone else.
 
 - name: Marble Magnificence
   url: https://marble.baby/
